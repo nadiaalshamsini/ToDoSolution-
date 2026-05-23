@@ -1,0 +1,11 @@
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\bin\Debug\net10.0\DataAccess.dll
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.dll
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+D:\fourthyear\term2\task\NtierTodoApp\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll
